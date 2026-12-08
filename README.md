@@ -1,5 +1,5 @@
 
-# Hola Mundo DevOps: CI/CD con GitHub Actions
+# DevOps: CI/CD con GitHub Actions
 
 Práctica final del curso de DevOps. Es una aplicación web "Hola Mundo" hecha con **Node.js y Express**, con pruebas unitarias, empaquetada en **Docker** y desplegada automáticamente en **Render** mediante un pipeline de **GitHub Actions**.
 
